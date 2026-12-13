@@ -36,6 +36,8 @@ Or install via the Skills CLI:
 npx skills add arm-pz/topic-primer --skill topic-primer
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/topic-primer
+
 ## Usage
 
 ```
